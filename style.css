@@ -32,7 +32,7 @@ nav.scrolled {
 .nav-container {
     max-width: 1200px;
     margin: 0 auto;
-    padding: 1rem 2rem;
+    padding: 0.75rem 1.5rem;
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -54,7 +54,7 @@ nav.scrolled {
 }
 
 .logo img {
-    height: 60px;
+    height: 75px;
     width: auto;
 }
 
@@ -109,7 +109,7 @@ nav.scrolled {
 
 /* ========== Hero Section ========== */
 .hero {
-    background: linear-gradient(135deg, rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45)), url('hero.jpg') center/cover;
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.45), rgba(0, 0, 0, 0.45)), url('hero.jpg') center/cover;
     padding: 10rem 2rem;
     text-align: center;
     color: #fff;
